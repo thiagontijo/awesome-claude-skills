@@ -126,6 +126,7 @@
 - [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Develop trading strategies and backtest them against Hyperliquid market data.
 - [krexa](https://github.com/Krexa-xyz/skills/tree/main/skills/krexa) - Research, backtest, and deploy trading strategies through Krexa.
 - [apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper) - Collect Reddit posts, comments, profiles, and communities through Apify.
+- [guessitup](https://github.com/thiagontijo/guessitup) - Statistics-based sports picks (NBA, NFL, soccer, NHL, tennis, MMA) with Poisson/Elo/Monte Carlo models, parlay and hedge math, and optional paper-trading bots.
 
 
 ## 🔬 Scientific & Research Tools
